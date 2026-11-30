@@ -847,6 +847,21 @@ input, textarea, select {
   object-fit: cover;
 }
 
+.photo-note {
+  display: block;
+  padding: 0.25rem var(--spacing-md) 0;
+  font-size: var(--font-size-xs);
+  color: var(--color-text-light);
+  text-align: right;
+}
+
+.modal-photo-note {
+  margin: calc(-1 * var(--spacing-md)) 0 var(--spacing-md);
+  font-size: var(--font-size-xs);
+  color: var(--color-text-light);
+  text-align: right;
+}
+
 .hotel-card-content {
   padding: var(--spacing-md);
 }

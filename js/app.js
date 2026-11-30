@@ -29,7 +29,7 @@ const ticketsData = [
     id: 'disney-2-day-theme-base',
     parkName: '2 Day Theme Base Ticket',
     category: 'disney',
-    image: 'https://admin.suncoastusa.com.br//ImagesForWeb/Parques/Carrosel/Wdw2Dias/Wdw2dias2Parques_3.jpg',
+    image: 'images/tickets/epcot-esfera.jpg',
     description: 'Ingresso de 2 dias para 2 parques do Walt Disney World: uma visita por dia ao EPCOT e ao Disney’s Animal Kingdom, sujeito à disponibilidade de datas.',
     price: 221.71,
     currency: 'USD',
@@ -114,7 +114,7 @@ const ticketsData = [
     id: 'universal-epic-universe',
     parkName: 'Epic Universe',
     category: 'universal',
-    image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Chronos_Tower_Front_Epic_Universe.jpg/500px-Chronos_Tower_Front_Epic_Universe.jpg',
+    image: 'images/blog/epic-universe-entrada.jpg',
     description: 'O mais novo parque da Universal, com Super Nintendo World, Como Treinar o Seu Dragão e o novo mundo de Harry Potter.',
     price: 164.99,
     currency: 'USD',
@@ -265,6 +265,7 @@ const hotelsData = [
     type: 'resort',
     location: 'Walt Disney World',
     image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600',
+    illustrative: true,
     priceRange: { min: 450, max: 800 },
     amenities: ['Piscina', 'Restaurante', 'Monorail']
   },
@@ -274,6 +275,7 @@ const hotelsData = [
     type: 'hotel',
     location: 'Universal Orlando',
     image: 'https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=600',
+    illustrative: true,
     priceRange: { min: 180, max: 350 },
     amenities: ['Piscina', 'Lazy River', 'Transporte']
   },
@@ -283,6 +285,7 @@ const hotelsData = [
     type: 'house',
     location: 'Kissimmee, FL',
     image: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=600',
+    illustrative: true,
     priceRange: { min: 200, max: 400 },
     amenities: ['Piscina privativa', 'Cozinha', '4 quartos']
   },
@@ -444,7 +447,7 @@ const blogData = [
   {
     id: 'b6',
     title: 'Melhores Comidas do Epic Universe',
-    image: 'images/blog/epic-universe-parque.jpg',
+    image: 'images/blog/epic-universe-entrada.jpg',
     excerpt: 'Do Ministério da Magia ao mundo do Mario: o que comer em cada área.',
     date: '23 Ago 2026',
     category: 'Dicas',
@@ -701,10 +704,11 @@ function renderHotelCard(hotel) {
           src="${hotel.image}" 
           srcset="${srcset}"
           sizes="(max-width: 576px) 100vw, (max-width: 992px) 50vw, 33vw"
-          alt="${hotel.name}" 
+          alt="${hotel.illustrative ? 'Foto ilustrativa de hospedagem' : hotel.name}" 
           class="hotel-card-image" 
           loading="lazy"
         >
+        ${hotel.illustrative ? '<span class="photo-note">Foto ilustrativa</span>' : ''}
         <div class="hotel-card-content">
           <span class="hotel-card-type">${hotel.type}</span>
           <h3 class="hotel-card-name">${hotel.name}</h3>
@@ -959,7 +963,8 @@ function openHotelModal(hotelId) {
   
   modalBody.innerHTML = `
     <div class="modal-hotel">
-      <img src="${hotel.image}" alt="${hotel.name}" class="modal-image" style="width:100%;height:300px;object-fit:cover;border-radius:var(--radius-md);margin-bottom:var(--spacing-lg);">
+      <img src="${hotel.image}" alt="${hotel.illustrative ? 'Foto ilustrativa de hospedagem' : hotel.name}" class="modal-image" style="width:100%;height:300px;object-fit:cover;border-radius:var(--radius-md);margin-bottom:var(--spacing-lg);">
+      ${hotel.illustrative ? '<p class="modal-photo-note">Foto ilustrativa</p>' : ''}
       <span class="hotel-card-type" style="margin-bottom:var(--spacing-sm);display:inline-block;">${hotel.type}</span>
       <h2 style="font-size:var(--font-size-2xl);margin-bottom:var(--spacing-sm);">${hotel.name}</h2>
       <p style="color:var(--color-text-light);margin-bottom:var(--spacing-md);">

@@ -3,7 +3,7 @@
  * Implements caching strategies for offline functionality
  */
 
-const CACHE_NAME = 'viagens-orlando-v54';
+const CACHE_NAME = 'viagens-orlando-v55';
 const OFFLINE_URL = 'offline.html';
 
 const STATIC_ASSETS = [
