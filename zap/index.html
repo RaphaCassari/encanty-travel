@@ -64,8 +64,8 @@
 
       var params = new URLSearchParams(window.location.search);
       var svc = (params.get('svc') || '').toLowerCase();
-      // ?src=youtube|tiktok|facebook muda "Vim pelo ..." e o rótulo no Analytics (sem src = Instagram)
-      var SOURCES = { instagram: 'Instagram', youtube: 'YouTube', tiktok: 'TikTok', facebook: 'Facebook' };
+      // ?src=youtube|tiktok|facebook|x|threads muda "Vim pelo ..." e o rótulo no Analytics (sem src = Instagram)
+      var SOURCES = { instagram: 'Instagram', youtube: 'YouTube', tiktok: 'TikTok', facebook: 'Facebook', x: 'X', threads: 'Threads' };
       var src = (params.get('src') || 'instagram').toLowerCase();
       if (!SOURCES[src]) src = 'instagram';
       var message = (MESSAGES[svc] || DEFAULT_MESSAGE).replace('{src}', SOURCES[src]);
