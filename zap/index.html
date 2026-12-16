@@ -74,6 +74,16 @@
       document.getElementById('zap-link').href = url;
       if (params.has('nogo')) return;   // modo de teste: não redireciona
 
+      var method = (src === 'instagram' ? 'whatsapp_bio' : 'whatsapp_' + src) + (svc && MESSAGES[svc] ? '_' + svc : '');
+
+      // Só conta lead quando parece uma pessoa: navegador não automatizado, aba visível
+      // e idioma português. Visitas automáticas (previews e robôs de redes sociais)
+      // viram o evento comum "whatsapp_redirect", que não é evento principal.
+      var langs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']);
+      var looksHuman = !navigator.webdriver &&
+        document.visibilityState === 'visible' &&
+        langs.some(function (l) { return String(l).toLowerCase().indexOf('pt') === 0; });
+
       var done = false;
       function go() {
         if (done) return;
@@ -81,8 +91,8 @@
         window.location.replace(url);
       }
       if (typeof gtag === 'function') {
-        gtag('event', 'generate_lead', {
-          method: (src === 'instagram' ? 'whatsapp_bio' : 'whatsapp_' + src) + (svc && MESSAGES[svc] ? '_' + svc : ''),
+        gtag('event', looksHuman ? 'generate_lead' : 'whatsapp_redirect', {
+          method: method,
           event_callback: go
         });
       }
