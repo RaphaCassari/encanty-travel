@@ -12,6 +12,8 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
+    // Não conta robôs: navegador automatizado ou sem idioma português.
+    if (navigator.webdriver || !(navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']).some(function (l) { return /^pt/i.test(l); })) window['ga-disable-G-9PYN45CP30'] = true;
     gtag('config', 'G-9PYN45CP30');
   </script>
 
