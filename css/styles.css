@@ -471,7 +471,7 @@ input, textarea, select {
   inset: 0;
   /* Foto real do Castelo da Cinderela (Magic Kingdom) à noite, já existente
      no repositório, sob overlay azul-marinho escuro (pedido da Raquel). */
-  background: url('../images/blog/natal-castelo-noite.jpg') center/cover no-repeat;
+  background: url('../images/blog/natal-castelo-noite.jpg') center 30%/cover no-repeat;
   background-color: var(--color-primary);
   transform: scale(1.1);
 }
@@ -479,7 +479,7 @@ input, textarea, select {
 .hero-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(8, 20, 38, 0.52) 0%, rgba(10, 26, 48, 0.74) 100%);
+  background: linear-gradient(180deg, rgba(8, 20, 38, 0.38) 0%, rgba(10, 26, 48, 0.62) 100%);
 }
 
 .hero-content {
