@@ -6,7 +6,7 @@
   <meta name="description" content="Encanty Travel - Sua agência especializada em viagens para Orlando. Ingressos para parques Disney, Universal, hospedagem e aluguel de carros.">
   <meta name="keywords" content="Orlando, Disney, Universal, viagem, ingressos, parques, hospedagem, aluguel de carros, Encanty Travel, guiamento virtual, Califórnia, Disneyland, cruzeiro Disney, Paris, Disneyland Paris, Japão, seguro viagem, visto americano">
   <meta name="author" content="Encanty Travel">
-  <meta name="theme-color" content="#1e3a5f">
+  <meta name="theme-color" content="#081426">
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-9PYN45CP30"></script>
@@ -38,7 +38,7 @@
   <link rel="preconnect" href="https://cdnjs.cloudflare.com">
   
   <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   
   <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -50,8 +50,9 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
   
   <!-- Custom Styles -->
-  <link rel="stylesheet" href="css/styles.css">
-  <link rel="stylesheet" href="css/animations.css">
+  <link rel="preload" as="image" href="images/blog/natal-castelo-noite.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="css/styles.css?v=3">
+  <link rel="stylesheet" href="css/animations.css?v=2">
   <link rel="stylesheet" href="css/responsive.css">
 
   <!-- Structured Data (Schema.org) -->
@@ -111,7 +112,8 @@
   <header class="header" id="header" role="banner">
     <nav class="nav container" aria-label="Navegação principal">
       <a href="./" class="nav-logo" aria-label="Encanty Travel - Página inicial">
-        <img src="assets/icons/icon.png" alt="Encanty Travel" class="logo-image">
+        <img src="assets/icons/icon.png" alt="" class="logo-image">
+        <span class="logo-text" aria-hidden="true"><span class="logo-script">Encanty</span><span class="logo-travel">Travel</span></span>
       </a>
       
       <ul class="nav-menu" id="nav-menu" role="menubar">
@@ -138,13 +140,20 @@
       <div class="hero-bg"></div>
       <div class="hero-overlay"></div>
       <div class="hero-content container">
+        <p class="hero-kicker">Sua viagem começa aqui</p>
         <h1 class="hero-title">Realize seu sonho de conhecer <span class="hero-highlight">Orlando</span></h1>
-        <p class="hero-subtitle">
+        <p class="hero-subtitle">Ingressos, hotel, carro, seguro viagem e visto — sua viagem para Disney e Orlando sem estresse, com atendimento personalizado.</p>
+        <p class="hero-typed" aria-hidden="true">
           <span id="typed-text"></span>
         </p>
-        <a href="#tickets" class="btn btn-primary hero-cta pulse">
-          <i class="fas fa-ticket-alt"></i> Ver Ingressos
-        </a>
+        <div class="hero-actions">
+          <a href="https://wa.me/5511983688641?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento%20gr%C3%A1tis%20para%20minha%20viagem%20a%20Orlando." class="btn btn-whatsapp hero-cta" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-whatsapp"></i> Pedir orçamento grátis
+          </a>
+          <a href="#tickets" class="btn btn-primary hero-cta pulse">
+            <i class="fas fa-ticket-alt"></i> Ver Ingressos
+          </a>
+        </div>
       </div>
       <div class="hero-scroll-indicator" aria-hidden="true">
         <span class="scroll-text">Role para baixo</span>
@@ -515,7 +524,7 @@
   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
   
   <!-- Custom Scripts -->
-  <script src="js/app.js?v=49"></script>
+  <script src="js/app.js?v=51"></script>
   
   <!-- Service Worker Registration -->
   <script>
