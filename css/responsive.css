@@ -292,6 +292,7 @@
   /* Remove hover effects on touch devices */
   .card:hover,
   .ticket-card:hover,
+  .ticket-card-wrapper:hover,
   .hotel-card:hover,
   .blog-card:hover,
   .contact-card:hover {
