@@ -43,24 +43,6 @@ const ticketsData = [
     ]
   },
   {
-    id: 'disney-mvmcp',
-    parkName: "Mickey's Very Merry Christmas Party",
-    category: 'disney',
-    image: 'https://images.unsplash.com/photo-1607245343572-e045934f85c9?w=600',
-    description: 'Caminhe pela Main Street, U.S.A. sob "neve", aprecie as decorações natalinas do Magic Kingdom e aproveite doces e bebidas festivas inclusos no ingresso, em noites selecionadas.',
-    price: 190.40,
-    currency: 'USD',
-    priceFrom: true,
-    promo: true,
-    features: [
-      'Cenas de neve na Main Street, U.S.A.',
-      'Decoração sazonal: laços, guirlandas, azevinho e luzes pelo Parque',
-      'Pontos fotográficos temáticos de fim de ano',
-      'Doces e bebidas festivas inclusos, sem custo adicional',
-      'Noites selecionadas entre 8 de novembro e 21 de dezembro de 2026'
-    ]
-  },
-  {
     id: 'universal-studios',
     parkName: 'Universal Studios',
     category: 'universal',
@@ -108,6 +90,26 @@ const ticketsData = [
 // Removidos temporariamente da vitrine (ainda salvos, só não aparecem no site).
 // Para reativar, mova o objeto de volta para dentro de ticketsData.
 const archivedTicketsData = [
+  // Festa de Natal 2026 encerrada (noites até 21/12/2026). Ao reativar,
+  // atualize datas e preço e mova de volta para ticketsData.
+  {
+    id: 'disney-mvmcp',
+    parkName: "Mickey's Very Merry Christmas Party",
+    category: 'disney',
+    image: 'https://images.unsplash.com/photo-1607245343572-e045934f85c9?w=600',
+    description: 'Caminhe pela Main Street, U.S.A. sob "neve", aprecie as decorações natalinas do Magic Kingdom e aproveite doces e bebidas festivas inclusos no ingresso, em noites selecionadas.',
+    price: 190.40,
+    currency: 'USD',
+    priceFrom: true,
+    promo: true,
+    features: [
+      'Cenas de neve na Main Street, U.S.A.',
+      'Decoração sazonal: laços, guirlandas, azevinho e luzes pelo Parque',
+      'Pontos fotográficos temáticos de fim de ano',
+      'Doces e bebidas festivas inclusos, sem custo adicional',
+      'Noites selecionadas entre 8 de novembro e 21 de dezembro de 2026'
+    ]
+  },
   {
     id: 'universal-orlando-all-parks',
     parkName: 'Universal Orlando All Parks Ticket',
@@ -636,6 +638,7 @@ function buildPackageWhatsAppMessage(pkg) {
 }
 
 function generateSrcset(baseUrl) {
+  if (!baseUrl.includes('images.unsplash.com')) return '';
   const widths = [300, 600, 900];
   return widths.map(w => `${baseUrl.replace('w=600', `w=${w}`)} ${w}w`).join(', ');
 }
@@ -653,6 +656,7 @@ function renderTicketCard(ticket) {
           alt="${ticket.parkName}"
           class="ticket-card-image"
           loading="lazy"
+          onerror="this.classList.add('img-failed')"
         >
         <div class="ticket-card-overlay"></div>
         ${ticket.promo ? '<span class="ticket-card-promo">Promoção</span>' : ''}
@@ -679,6 +683,7 @@ function renderPackageCard(pkg) {
           alt="${pkg.name}"
           class="ticket-card-image"
           loading="lazy"
+          onerror="this.classList.add('img-failed')"
         >
         <div class="ticket-card-overlay"></div>
         <span class="ticket-card-promo">Oferta especial</span>
@@ -709,6 +714,7 @@ function renderHotelCard(hotel) {
           alt="${hotel.illustrative ? 'Foto ilustrativa de hospedagem' : hotel.name}" 
           class="hotel-card-image" 
           loading="lazy"
+          onerror="this.classList.add('img-failed')"
         >
         ${hotel.illustrative ? '<span class="photo-note">Foto ilustrativa</span>' : ''}
         <div class="hotel-card-content">
@@ -737,6 +743,7 @@ function renderBlogCard(post) {
         alt="${post.title}"
         class="blog-card-image"
         loading="lazy"
+        onerror="this.classList.add('img-failed')"
       >
       <div class="blog-card-content">
         <span class="blog-card-category">${post.category}</span>
