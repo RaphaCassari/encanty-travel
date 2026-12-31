@@ -8,13 +8,13 @@
    ======================================== */
 :root {
   /* Colors */
-  --color-primary: #1e3a5f;
-  --color-primary-light: #2d5a87;
-  --color-primary-dark: #152a45;
-  --color-secondary: #f7931e;
-  --color-secondary-light: #ffb347;
-  --color-secondary-dark: #d97d0d;
-  --color-accent: #00a8e8;
+  --color-primary: #12263f;
+  --color-primary-light: #1d3a63;
+  --color-primary-dark: #081426;
+  --color-secondary: #c9a227;
+  --color-secondary-light: #e8c96a;
+  --color-secondary-dark: #a8861d;
+  --color-accent: #b8912a;
   --color-success: #28a745;
   --color-error: #dc3545;
   --color-warning: #ffc107;
@@ -34,22 +34,22 @@
   --color-text-inverse: #ffffff;
   
   /* Background Colors */
-  --color-background: #ffffff;
-  --color-background-alt: #f8f9fa;
-  --color-background-dark: #1e3a5f;
+  --color-background: #fffdf8;
+  --color-background-alt: #f7f3e8;
+  --color-background-dark: #081426;
   
   /* Gradients */
-  --gradient-primary: linear-gradient(135deg, #1e3a5f 0%, #2d5a87 100%);
-  --gradient-secondary: linear-gradient(135deg, #f7931e 0%, #ffb347 100%);
-  --gradient-accent: linear-gradient(135deg, #00a8e8 0%, #0077b6 100%);
-  --gradient-hero: linear-gradient(180deg, rgba(30, 58, 95, 0.7) 0%, rgba(30, 58, 95, 0.9) 100%);
+  --gradient-primary: linear-gradient(135deg, #12263f 0%, #1d3a63 100%);
+  --gradient-secondary: linear-gradient(135deg, #c9a227 0%, #e8c96a 100%);
+  --gradient-accent: linear-gradient(135deg, #12263f 0%, #c9a227 100%);
+  --gradient-hero: linear-gradient(180deg, rgba(8, 20, 38, 0.7) 0%, rgba(8, 20, 38, 0.92) 100%);
   
   /* Shadows */
   --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
   --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.15);
   --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.2);
   --shadow-xl: 0 12px 32px rgba(0, 0, 0, 0.25);
-  --shadow-glow: 0 0 20px rgba(247, 147, 30, 0.3);
+  --shadow-glow: 0 0 20px rgba(201, 162, 39, 0.35);
   
   /* Spacing */
   --spacing-xs: 0.5rem;
@@ -62,6 +62,8 @@
   /* Typography */
   --font-primary: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-secondary: 'Open Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-script: 'Great Vibes', cursive;
   
   --font-size-xs: 0.75rem;
   --font-size-sm: 0.875rem;
@@ -94,7 +96,7 @@
   --radius-md: 8px;
   --radius-lg: 16px;
   --radius-xl: 24px;
-  --radius-full: 50%;
+  --radius-full: 999px;
   
   /* Z-Index Scale */
   --z-base: 1;
@@ -187,6 +189,9 @@ input, textarea, select {
 
 .section {
   padding: var(--spacing-xxl) 0;
+  /* Header fixo (32px da barra de cotação + 100px da nav): sem isto o
+     título da seção fica escondido sob o header ao navegar por âncora. */
+  scroll-margin-top: 132px;
 }
 
 .section-header {
@@ -195,6 +200,7 @@ input, textarea, select {
 }
 
 .section-title {
+  font-family: var(--font-display);
   font-size: var(--font-size-3xl);
   font-weight: var(--font-weight-bold);
   color: var(--color-primary);
@@ -244,7 +250,7 @@ input, textarea, select {
 
 .btn-primary {
   background: var(--gradient-secondary);
-  color: var(--color-text-inverse);
+  color: #081426;
   box-shadow: var(--shadow-md);
 }
 
@@ -334,7 +340,7 @@ input, textarea, select {
 }
 
 .header.scrolled {
-  background: rgba(30, 58, 95, 0.95);
+  background: rgba(8, 20, 38, 0.96);
   backdrop-filter: blur(10px);
   box-shadow: var(--shadow-md);
 }
@@ -349,11 +355,35 @@ input, textarea, select {
 .nav-logo {
   display: flex;
   align-items: center;
+  gap: 10px;
+  text-decoration: none;
 }
 
 .logo-image {
-  height: 92px;
+  height: 72px;
   width: auto;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.logo-script {
+  font-family: var(--font-script);
+  font-size: 2.4rem;
+  color: var(--color-secondary-light);
+}
+
+.logo-travel {
+  font-family: var(--font-primary);
+  font-size: 0.62rem;
+  font-weight: var(--font-weight-medium);
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: #cfd8e6;
+  margin-top: 2px;
 }
 
 .logo-highlight {
@@ -439,14 +469,17 @@ input, textarea, select {
 .hero-bg {
   position: absolute;
   inset: 0;
-  background: url('https://images.unsplash.com/photo-1597466599360-3b9775841aec?w=1920') center/cover no-repeat;
+  /* Foto real do Castelo da Cinderela (Magic Kingdom) à noite, já existente
+     no repositório, sob overlay azul-marinho escuro (pedido da Raquel). */
+  background: url('../images/blog/natal-castelo-noite.jpg') center/cover no-repeat;
+  background-color: var(--color-primary);
   transform: scale(1.1);
 }
 
 .hero-overlay {
   position: absolute;
   inset: 0;
-  background: var(--gradient-hero);
+  background: linear-gradient(180deg, rgba(8, 20, 38, 0.78) 0%, rgba(10, 26, 48, 0.88) 100%);
 }
 
 .hero-content {
@@ -457,22 +490,62 @@ input, textarea, select {
   padding: var(--spacing-lg);
 }
 
+.hero-kicker {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: var(--color-secondary-light);
+  margin-bottom: var(--spacing-md);
+  text-shadow: var(--text-outline);
+}
+
 .hero-title {
+  font-family: var(--font-display);
   font-size: var(--font-size-hero);
-  font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-semibold);
   color: var(--color-text-inverse);
   margin-bottom: var(--spacing-md);
   line-height: 1.1;
 }
 
 .hero-highlight {
-  color: var(--color-secondary);
+  font-family: var(--font-script);
+  font-weight: 400;
+  font-size: 1.45em;
+  color: var(--color-secondary-light);
+  white-space: nowrap;
 }
 
 .hero-subtitle {
   font-size: var(--font-size-xl);
+  margin-bottom: var(--spacing-md);
+  text-shadow: var(--text-outline);
+}
+
+.hero-typed {
+  font-size: var(--font-size-lg);
+  min-height: 1.6em;
   margin-bottom: var(--spacing-xl);
-  min-height: 2em;
+  text-shadow: var(--text-outline);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+  justify-content: center;
+}
+
+.btn-whatsapp {
+  background: #25D366;
+  color: #fff;
+  box-shadow: var(--shadow-md);
+}
+
+.btn-whatsapp:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
 }
 
 .typed-cursor {
@@ -653,6 +726,10 @@ input, textarea, select {
   box-shadow: var(--shadow-md);
   transition: all var(--transition-normal);
   cursor: pointer;
+  min-height: 220px;
+  /* Fallback visual: se a foto (muitas são de CDN externo) falhar ou
+     demorar, o card mostra gradiente da marca em vez de bloco preto. */
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-accent) 100%);
 }
 
 .ticket-card:hover {
@@ -664,12 +741,18 @@ input, textarea, select {
   width: 100%;
   height: 220px;
   object-fit: cover;
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-accent) 100%);
+}
+
+/* Imagem que falhou: some e deixa o gradiente + overlay + textos do card */
+img.img-failed {
+  opacity: 0;
 }
 
 .ticket-card-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, transparent 40%, rgba(30, 58, 95, 0.95) 100%);
+  background: linear-gradient(180deg, transparent 40%, rgba(8, 20, 38, 0.95) 100%);
 }
 
 .ticket-card-promo {
@@ -746,6 +829,7 @@ input, textarea, select {
   width: 100%;
   margin-top: var(--spacing-sm);
   padding: 0.55rem 1rem;
+  min-height: 44px;
   border-radius: var(--radius-full);
   border: 1.5px solid #25D366;
   background: transparent;
@@ -845,6 +929,7 @@ input, textarea, select {
   width: 100%;
   height: 200px;
   object-fit: cover;
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-accent) 100%);
 }
 
 .photo-note {
@@ -931,6 +1016,7 @@ input, textarea, select {
   width: 100%;
   height: 200px;
   object-fit: cover;
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-accent) 100%);
 }
 
 .blog-card-content {
