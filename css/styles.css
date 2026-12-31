@@ -475,7 +475,7 @@ input, textarea, select {
   inset: 0;
   /* Foto real do Castelo da Cinderela (Magic Kingdom) à noite, já existente
      no repositório, sob overlay azul-marinho escuro (pedido da Raquel). */
-  background: url('../images/hero-castelo.jpg') center 38%/cover no-repeat;
+  background: url('../images/hero-castelo-noite.jpg') center 38%/cover no-repeat;
   background-color: var(--color-primary);
   transform: scale(1.1);
   filter: brightness(1.05) saturate(1.05);
