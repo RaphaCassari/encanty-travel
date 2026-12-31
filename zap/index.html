@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#1e3a5f">
-  <link rel="icon" type="image/png" href="../assets/icons/icon.png">
+  <link rel="icon" type="image/png" href="../assets/icons/icon.png?v=2">
   <title>Fale no WhatsApp - Encanty Travel</title>
 
   <!-- Google tag (gtag.js) -->
@@ -39,7 +39,7 @@
 </head>
 <body>
   <main>
-    <img src="../assets/icons/icon.png" alt="Encanty Travel">
+    <img src="../assets/icons/icon.png?v=2" alt="Encanty Travel">
     <h1>Abrindo o WhatsApp...</h1>
     <p>Se não abrir sozinho, toque no botão abaixo.</p>
     <a class="btn" id="zap-link" href="https://wa.me/5511983688641">Falar no WhatsApp</a>
@@ -48,7 +48,7 @@
   <script>
     (function () {
       var NUMBER = '5511983688641';
-      // ?svc=ingressos|hotel|carro|seguro|visto|passeios|guiamento|california|cruzeiro|paris|japao muda a mensagem pronta
+      // ?svc=ingressos|hotel|carro|seguro|visto|passeios|guiamento|california|cruzeiro|paris muda a mensagem pronta
       var MESSAGES = {
         ingressos: 'Olá! Vim pelo {src} e quero saber sobre ingressos para os parques.',
         hotel: 'Olá! Vim pelo {src} e quero saber sobre hospedagem.',
@@ -59,8 +59,7 @@
         guiamento: 'Olá! Vim pelo {src} e quero saber sobre o guiamento virtual.',
         california: 'Olá! Vim pelo {src} e quero saber sobre uma viagem para a Califórnia.',
         cruzeiro: 'Olá! Vim pelo {src} e quero saber sobre cruzeiros Disney.',
-        paris: 'Olá! Vim pelo {src} e quero saber sobre uma viagem para Paris e Europa.',
-        japao: 'Olá! Vim pelo {src} e quero saber sobre uma viagem para o Japão.'
+        paris: 'Olá! Vim pelo {src} e quero saber sobre uma viagem para Paris e Europa.'
       };
       var DEFAULT_MESSAGE = 'Olá! Vim pelo {src} e gostaria de planejar minha viagem.';
 
