@@ -14,17 +14,105 @@ const ticketsData = [
     category: 'disney',
     image: 'images/tickets/4-park-magic.jpg',
     description: 'Experimente 4 dias de magia e emoção nos parques temáticos do Walt Disney World: uma visita por dia a cada um dos 4 parques.',
-    price: 520.37,
-    currency: 'USD',
+    price: 3183.11,
+    currency: 'BRL',
+    priceNote: 'Por pessoa · varia por data e câmbio',
     priceFrom: true,
     features: [
       'Magic Kingdom, EPCOT, Hollywood Studios e Animal Kingdom (1 dia em cada)',
       'Não permite repetir parque no mesmo ingresso',
-      'Válido por 6 dias após a data do primeiro uso',
+      'Vendas até 15/05/2027; uso de 03/01 a 22/05/2027',
+      'Uso completo em até 6 dias após o primeiro uso, sem reserva de parque',
       'Estacionamento não incluído',
-      'Valor à vista no Pix, com desconto'
+      'Preço de referência de janeiro/2027, sujeito a câmbio e disponibilidade'
     ]
   },
+  {
+    id: 'disney-2-dias-base',
+    parkName: 'Disney 2 Dias Base',
+    category: 'disney',
+    image: 'images/tickets/epcot-esfera.jpg',
+    description: 'Ingresso de 2 dias para os parques temáticos do Walt Disney World, um parque por dia, com data de início escolhida na compra.',
+    price: 2313.44,
+    currency: 'BRL',
+    priceFrom: true,
+    priceNote: 'Por pessoa · varia por data e câmbio',
+    features: [
+      '2 dias de parque, 1 parque temático por dia',
+      'Ingresso datado: escolha a data de início na compra',
+      'Preço de referência de janeiro/2027, sujeito a câmbio e disponibilidade',
+      'Estacionamento não incluído'
+    ]
+  },
+  {
+    id: 'universal-studios',
+    parkName: 'Universal Studios — 1 Dia Base',
+    category: 'universal',
+    image: 'images/tickets/universal-studios.jpg',
+    description: 'Aventuras cinematográficas e o mundo de Harry Potter.',
+    price: 1013.67,
+    currency: 'BRL',
+    priceNote: 'Por pessoa · varia por data e câmbio',
+    priceFrom: true,
+    features: ['Wizarding World', 'Transformers', 'Minions']
+  },
+  {
+    id: 'universal-epic-universe',
+    parkName: 'Epic Universe — 1 Dia',
+    category: 'universal',
+    image: 'images/blog/epic-universe-entrada.jpg',
+    description: 'O mais novo parque da Universal, com Super Nintendo World, Como Treinar o Seu Dragão e o novo mundo de Harry Potter.',
+    price: 1148.28,
+    currency: 'BRL',
+    priceNote: 'Por pessoa · varia por data e câmbio',
+    priceFrom: true,
+    features: ['Super Nintendo World', 'How to Train Your Dragon - Isle of Berk', 'Harry Potter - Ministry of Magic', 'Dark Universe']
+  },
+  {
+    id: 'universal-park-to-park-1-dia',
+    parkName: 'Universal Park-to-Park — 1 Dia',
+    category: 'universal',
+    image: 'images/tickets/universal-studios.jpg',
+    description: 'Um dia trocando de parque entre Universal Studios e Islands of Adventure, incluindo o Hogwarts Express entre o Beco Diagonal e Hogsmeade.',
+    price: 1383.82,
+    currency: 'BRL',
+    priceFrom: true,
+    priceNote: 'Por pessoa · varia por data e câmbio',
+    features: ['Universal Studios + Islands of Adventure no mesmo dia', 'Hogwarts Express incluído', 'Ingresso datado de 1 dia']
+  },
+  {
+    id: 'universal-promo-3-dias',
+    parkName: 'Promo Universal 3 Dias — 1 Parque por Dia',
+    category: 'universal',
+    image: 'images/tickets/universal-studios.jpg',
+    description: 'Promoção: 3 dias de Universal, um dia em cada parque — Universal Studios, Islands of Adventure e Epic Universe.',
+    price: 1786.77,
+    currency: 'BRL',
+    priceFrom: true,
+    promo: true,
+    priceNote: 'Por pessoa · varia por data e câmbio',
+    features: ['1 dia em cada um dos 3 parques', 'Vendas até 24/02/2027', 'Uso até 24/04/2027, em 7 dias consecutivos a partir do primeiro uso']
+  },
+  {
+    id: 'universal-promo-2-park-to-park-epic',
+    parkName: 'Promo 2 Dias Park-to-Park + 1 Dia Epic',
+    category: 'universal',
+    image: 'images/blog/epic-universe-entrada.jpg',
+    description: 'Promoção: 2 dias Park-to-Park entre Universal Studios e Islands of Adventure, mais 1 dia de Epic Universe.',
+    price: 2019.95,
+    currency: 'BRL',
+    priceFrom: true,
+    promo: true,
+    priceNote: 'Por pessoa · varia por data e câmbio',
+    features: ['2 dias Park-to-Park + 1 dia Epic Universe', 'Vendas até 24/02/2027', 'Uso até 24/04/2027, em 7 dias consecutivos a partir do primeiro uso']
+  }
+];
+
+// Removidos temporariamente da vitrine (ainda salvos, só não aparecem no site).
+// Para reativar, mova o objeto de volta para dentro de ticketsData.
+const archivedTicketsData = [
+  // 2 Day EPCOT + Animal Kingdom encerrado (ago–out/2026, sem renovação 2027),
+  // arquivado em 01/01/2027. Ao reativar, atualize preço e condições.
   {
     id: 'disney-2-day-theme-base',
     parkName: '2 Day Theme Base Ticket',
@@ -42,33 +130,6 @@ const ticketsData = [
       'Ingresso não reembolsável e estacionamento não incluído'
     ]
   },
-  {
-    id: 'universal-studios',
-    parkName: 'Universal Studios',
-    category: 'universal',
-    image: 'images/tickets/universal-studios.jpg',
-    description: 'Aventuras cinematográficas e o mundo de Harry Potter.',
-    price: 164.99,
-    currency: 'USD',
-    priceFrom: true,
-    features: ['Wizarding World', 'Transformers', 'Minions']
-  },
-  {
-    id: 'universal-epic-universe',
-    parkName: 'Epic Universe',
-    category: 'universal',
-    image: 'images/blog/epic-universe-entrada.jpg',
-    description: 'O mais novo parque da Universal, com Super Nintendo World, Como Treinar o Seu Dragão e o novo mundo de Harry Potter.',
-    price: 164.99,
-    currency: 'USD',
-    priceFrom: true,
-    features: ['Super Nintendo World', 'How to Train Your Dragon - Isle of Berk', 'Harry Potter - Ministry of Magic', 'Dark Universe']
-  }
-];
-
-// Removidos temporariamente da vitrine (ainda salvos, só não aparecem no site).
-// Para reativar, mova o objeto de volta para dentro de ticketsData.
-const archivedTicketsData = [
   // Promoção Park-to-Park + 2 dias grátis encerrada (vendas até 16/12/2026),
   // removida da vitrine a pedido da Raquel em 01/01/2027. Ao reativar,
   // atualize preço e condições e mova de volta para ticketsData.
@@ -218,12 +279,13 @@ const archivedTicketsData = [
 const ticketsDataContinued = [
   {
     id: 'universal-islands',
-    parkName: 'Islands of Adventure',
+    parkName: 'Islands of Adventure — 1 Dia Base',
     category: 'universal',
     image: 'https://images.unsplash.com/photo-1544591518-5d1fdb9f5b6d?w=600',
     description: 'Ilhas temáticas com montanhas-russas incríveis.',
-    price: 164.99,
-    currency: 'USD',
+    price: 1013.67,
+    currency: 'BRL',
+    priceNote: 'Por pessoa · varia por data e câmbio',
     priceFrom: true,
     features: ['Hogwarts Express', 'Velocicoaster', 'Jurassic World']
   },
@@ -233,8 +295,9 @@ const ticketsDataContinued = [
     category: 'seaworld',
     image: 'https://images.unsplash.com/photo-1721141877645-4404b8b241f8?w=600',
     description: 'Vida marinha, shows e montanhas-russas emocionantes.',
-    price: 93.24,
-    currency: 'USD',
+    price: 585.24,
+    currency: 'BRL',
+    priceNote: 'Por pessoa · varia por data e câmbio',
     priceFrom: true,
     features: ['Shows com animais', 'Mako', 'Kraken']
   },
@@ -244,21 +307,23 @@ const ticketsDataContinued = [
     category: 'other',
     image: 'https://images.unsplash.com/photo-1706043904134-425b12ad8fd4?w=600',
     description: 'Parque temático africano com as melhores montanhas-russas.',
-    price: 94.06,
-    currency: 'USD',
+    price: 590.36,
+    currency: 'BRL',
+    priceNote: 'Por pessoa · varia por data e câmbio',
     priceFrom: true,
     features: ['SheiKra', 'Cheetah Hunt', 'Safari']
   },
   {
     id: 'legoland',
-    parkName: 'LEGOLAND Florida',
+    parkName: 'LEGOLAND Florida + SEA LIFE',
     category: 'other',
     image: 'https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=600',
     description: 'Diversão para toda família no mundo LEGO.',
-    price: 97.22,
-    currency: 'USD',
+    price: 485.15,
+    currency: 'BRL',
+    priceNote: 'Por pessoa · varia por data e câmbio',
     priceFrom: true,
-    features: ['Miniland USA', 'LEGO Movie World', 'Water Park']
+    features: ['LEGOLAND Florida + SEA LIFE Florida incluído', 'Miniland USA', 'LEGO Movie World']
   }
 ];
 
@@ -327,8 +392,8 @@ const californiaTicketsData = [
     category: 'california',
     image: 'images/tickets/disneyland-roda-mickey.jpg',
     description: 'Ingresso de 1 dia para a Disneyland Resort, na Califórnia: entrada em um parque por dia, Disneyland Park ou Disney California Adventure.',
-    price: 257.56,
-    currency: 'USD',
+    price: 681.96,
+    currency: 'BRL',
     priceFrom: true,
     priceNote: 'Varia por data · reserva obrigatória',
     askDate: true,
@@ -346,8 +411,8 @@ const californiaTicketsData = [
     category: 'california',
     image: 'images/tickets/disneyland-roda-mickey-park-hopper.jpg',
     description: 'Ingresso de 1 dia com Park Hopper para a Disneyland Resort, na Califórnia: os dois parques no mesmo dia.',
-    price: 363.94,
-    currency: 'USD',
+    price: 1146.96,
+    currency: 'BRL',
     priceFrom: true,
     priceNote: 'Varia por data · reserva obrigatória',
     askDate: true,
@@ -358,6 +423,19 @@ const californiaTicketsData = [
       'Valor a partir de: o preço muda conforme a data escolhida',
       'Reserva do parque obrigatória para a data da visita'
     ]
+  },
+  {
+    id: 'universal-hollywood-2-dia-gratis',
+    parkName: 'Universal Studios Hollywood + 2º Dia Grátis',
+    category: 'california',
+    image: '',
+    description: 'Ingresso para o Universal Studios Hollywood, na Califórnia, com o segundo dia grátis.',
+    price: 580.19,
+    currency: 'BRL',
+    priceFrom: true,
+    promo: true,
+    priceNote: 'Por pessoa · varia por data e câmbio',
+    features: ['Universal Studios Hollywood', '2º dia grátis', 'Consulte as condições de uso no atendimento']
   }
 ];
 
