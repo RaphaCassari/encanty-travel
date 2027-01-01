@@ -2,87 +2,78 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://encantytravel.com.br/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
-    <loc>https://encantytravel.com.br/sobre.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <loc>https://encantytravel.com.br/ingressos/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
-    <loc>https://encantytravel.com.br/faq.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://encantytravel.com.br/pacotes/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
-    <loc>https://encantytravel.com.br/blog.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://encantytravel.com.br/hospedagem/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
-    <loc>https://encantytravel.com.br/blog-ingresso-disney-parcelado.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://encantytravel.com.br/servicos/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
-    <loc>https://encantytravel.com.br/blog-universal-ou-disney.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://encantytravel.com.br/blog-aluguel-carro-orlando.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://encantytravel.com.br/blog-documentos-viagem-orlando.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://encantytravel.com.br/blog-comidas-volcano-bay.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://encantytravel.com.br/blog-comidas-epic-universe.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://encantytravel.com.br/blog-disneyland-california-como-funciona.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://encantytravel.com.br/blog-mickeys-christmas-party.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://encantytravel.com.br/termos.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://encantytravel.com.br/privacidade.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://encantytravel.com.br/creditos.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
+    <loc>https://encantytravel.com.br/contato/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://encantytravel.com.br/guiamento-virtual.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://encantytravel.com.br/sobre.html</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://encantytravel.com.br/faq.html</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://encantytravel.com.br/blog.html</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://encantytravel.com.br/blog-como-escolher-agencia-orlando.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://encantytravel.com.br/blog-ingresso-disney-parcelado.html</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://encantytravel.com.br/blog-universal-ou-disney.html</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://encantytravel.com.br/blog-aluguel-carro-orlando.html</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://encantytravel.com.br/blog-documentos-viagem-orlando.html</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://encantytravel.com.br/blog-disneyland-california-como-funciona.html</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://encantytravel.com.br/blog-comidas-epic-universe.html</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://encantytravel.com.br/blog-comidas-volcano-bay.html</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://encantytravel.com.br/blog-mickeys-christmas-party.html</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
 </urlset>

@@ -3,7 +3,7 @@
  * Implements caching strategies for offline functionality
  */
 
-const CACHE_NAME = 'viagens-orlando-v72';
+const CACHE_NAME = 'viagens-orlando-v73';
 const OFFLINE_URL = 'offline.html';
 
 const STATIC_ASSETS = [
@@ -15,11 +15,16 @@ const STATIC_ASSETS = [
   'css/responsive.css',
   'js/app.js',
   'manifest.json',
-  'assets/icons/icon.png'
+  'assets/icons/icon.png',
+  'ingressos/',
+  'pacotes/',
+  'hospedagem/',
+  'servicos/',
+  'contato/'
 ];
 
 const EXTERNAL_ASSETS = [
-  'https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap',
+  'https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap',
   'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css',
   'https://unpkg.com/aos@2.3.1/dist/aos.css',
   'https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css'

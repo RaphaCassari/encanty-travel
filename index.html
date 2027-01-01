@@ -3,8 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Encanty Travel - Sua agência especializada em viagens para Orlando. Ingressos para parques Disney, Universal, hospedagem e aluguel de carros.">
-  <meta name="keywords" content="Orlando, Disney, Universal, viagem, ingressos, parques, hospedagem, aluguel de carros, Encanty Travel, guiamento virtual, Califórnia, Disneyland, cruzeiro Disney, Paris, Disneyland Paris, seguro viagem, visto americano">
+  <meta name="description" content="Ingressos Disney e Universal, hotel, carro, seguro e visto para Orlando e Califórnia, com atendimento personalizado da Raquel. Peça orçamento no WhatsApp.">
+  <link rel="canonical" href="https://encantytravel.com.br/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Encanty Travel">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Ingressos Disney e Orlando | Encanty Travel">
+  <meta property="og:description" content="Ingressos Disney e Universal, hotel, carro, seguro e visto para Orlando e Califórnia, com atendimento personalizado da Raquel. Peça orçamento no WhatsApp.">
+  <meta property="og:url" content="https://encantytravel.com.br/">
+  <meta property="og:image" content="https://encantytravel.com.br/images/og/og-encanty-castelo.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ingressos Disney e Orlando | Encanty Travel">
+  <meta name="twitter:description" content="Ingressos Disney e Universal, hotel, carro, seguro e visto para Orlando e Califórnia, com atendimento personalizado da Raquel. Peça orçamento no WhatsApp.">
+  <meta name="twitter:image" content="https://encantytravel.com.br/images/og/og-encanty-castelo.jpg">
   <meta name="author" content="Encanty Travel">
   <meta name="theme-color" content="#081426">
 
@@ -20,17 +33,13 @@
   </script>
 
   <!-- Open Graph / Social Media -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Encanty Travel - Especialistas em Orlando">
-  <meta property="og:description" content="Ingressos para parques, hospedagem e aluguel de carros em Orlando. Atendimento personalizado e parcelamento em até 12x.">
-  <meta property="og:image" content="assets/icons/icon.png?v=2">
   
   <!-- PWA -->
   <link rel="manifest" href="manifest.json">
   <link rel="apple-touch-icon" href="assets/icons/icon.png?v=2">
   <link rel="icon" type="image/png" href="assets/icons/icon.png?v=2">
   
-  <title>Encanty Travel - Especialistas em Orlando ✨</title>
+  <title>Ingressos Disney e Orlando | Encanty Travel</title>
   
   <!-- Preconnect for performance -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -51,7 +60,7 @@
   
   <!-- Custom Styles -->
   <link rel="preload" as="image" href="images/hero-castelo-noite.jpg" fetchpriority="high">
-  <link rel="stylesheet" href="css/styles.css?v=13">
+  <link rel="stylesheet" href="css/styles.css?v=14">
   <link rel="stylesheet" href="css/animations.css?v=2">
   <link rel="stylesheet" href="css/responsive.css">
 
@@ -85,7 +94,9 @@
       "https://www.instagram.com/encantytravel/",
       "https://www.youtube.com/@encantytravelbr",
       "https://www.tiktok.com/@encanty.travel",
-      "https://www.facebook.com/profile.php?id=61596527144478"
+      "https://www.facebook.com/profile.php?id=61596527144478",
+      "https://www.threads.com/@encantytravel",
+      "https://www.kwai.com/@encanty.travel"
     ],
     "founder": {
       "@type": "Person",
@@ -118,13 +129,13 @@
       
       <ul class="nav-menu" id="nav-menu" role="menubar">
         <li role="none"><a href="#home" class="nav-link" role="menuitem">Início</a></li>
-        <li role="none"><a href="#tickets" class="nav-link" role="menuitem">Ingressos</a></li>
-        <li role="none"><a href="#packages" class="nav-link" role="menuitem">Pacotes</a></li>
-        <li role="none"><a href="#hotels" class="nav-link" role="menuitem">Hospedagem</a></li>
-        <li role="none"><a href="#services" class="nav-link" role="menuitem">Serviços</a></li>
+        <li role="none"><a href="ingressos/" class="nav-link" role="menuitem">Ingressos</a></li>
+        <li role="none"><a href="pacotes/" class="nav-link" role="menuitem">Pacotes</a></li>
+        <li role="none"><a href="hospedagem/" class="nav-link" role="menuitem">Hospedagem</a></li>
+        <li role="none"><a href="servicos/" class="nav-link" role="menuitem">Serviços</a></li>
         <li role="none"><a href="#cars" class="nav-link" role="menuitem">Aluguel de Carros</a></li>
-        <li role="none"><a href="#blog" class="nav-link" role="menuitem">Blog</a></li>
-        <li role="none"><a href="#contact" class="nav-link" role="menuitem">Contato</a></li>
+        <li role="none"><a href="blog.html" class="nav-link" role="menuitem">Blog</a></li>
+        <li role="none"><a href="contato/" class="nav-link" role="menuitem">Contato</a></li>
       </ul>
       
       <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
@@ -150,7 +161,7 @@
           <a href="https://wa.me/5511983688641?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento%20gr%C3%A1tis%20para%20minha%20viagem%20a%20Orlando." class="btn btn-whatsapp hero-cta" target="_blank" rel="noopener noreferrer">
             <i class="fab fa-whatsapp"></i> Pedir orçamento grátis
           </a>
-          <a href="#tickets" class="btn btn-primary hero-cta pulse">
+          <a href="ingressos/" class="btn btn-primary hero-cta pulse">
             <i class="fas fa-ticket-alt"></i> Ver Ingressos
           </a>
         </div>
@@ -205,6 +216,16 @@
         <div class="tickets-grid" id="tickets-grid" role="tabpanel">
           <!-- Cards serão renderizados via JavaScript -->
         </div>
+        <noscript>
+          <ul>
+            <li><a href="ingressos/">4-Park Magic Ticket Disney</a> — a partir de US$ 520,37 sem taxas</li>
+            <li><a href="ingressos/">2 Day Theme Base Ticket (EPCOT e Animal Kingdom)</a> — a partir de US$ 221,71 sem taxas</li>
+            <li><a href="ingressos/">Universal Studios, Islands of Adventure e Epic Universe</a> — a partir de US$ 164,99 sem taxas</li>
+            <li><a href="ingressos/">SeaWorld Orlando</a> — a partir de US$ 93,24 sem taxas</li>
+            <li><a href="ingressos/">Disneyland Califórnia</a> — a partir de US$ 257,56, varia por data, reserva obrigatória</li>
+          </ul>
+        </noscript>
+        <div class="blog-cta"><a href="ingressos/" class="btn btn-outline">Ver todos os ingressos e preços</a></div>
       </div>
     </section>
 
@@ -219,6 +240,8 @@
         <div class="tickets-grid" id="packages-grid">
           <!-- Cards serão renderizados via JavaScript -->
         </div>
+        <noscript><p><a href="pacotes/">Pacote Disney's All-Star Sports Resort + ingressos de 4 dias</a> — a partir de US$ 2.578,05 por pessoa, base 2 adultos, sem taxas. Check-in de 1º a 8 de julho de 2027.</p></noscript>
+        <div class="blog-cta"><a href="pacotes/" class="btn btn-outline">Ver pacotes hotel + ingressos</a></div>
       </div>
     </section>
 
@@ -273,6 +296,8 @@
           <div class="swiper-button-prev" aria-label="Anterior"></div>
           <div class="swiper-button-next" aria-label="Próximo"></div>
         </div>
+        <noscript><p>Hotéis Disney e Universal e casas em Kissimmee: veja opções e diárias de referência na página de <a href="hospedagem/">hospedagem em Orlando</a>.</p></noscript>
+        <div class="blog-cta"><a href="hospedagem/" class="btn btn-outline">Ver hospedagem em Orlando</a></div>
       </div>
     </section>
 
@@ -335,6 +360,7 @@
             <button class="btn btn-secondary service-btn" data-service="visto" data-service-name="ajuda com o visto americano">Pedir orçamento</button>
           </article>
         </div>
+        <div class="blog-cta"><a href="servicos/" class="btn btn-outline">Ver todos os serviços e destinos</a></div>
       </div>
     </section>
 
@@ -425,12 +451,13 @@
         <div class="footer-links">
           <h4 class="footer-title">Links Rápidos</h4>
           <ul>
-            <li><a href="#tickets">Ingressos</a></li>
-            <li><a href="#packages">Pacotes</a></li>
-            <li><a href="#hotels">Hospedagem</a></li>
-            <li><a href="#services">Serviços</a></li>
+            <li><a href="ingressos/">Ingressos</a></li>
+            <li><a href="pacotes/">Pacotes</a></li>
+            <li><a href="hospedagem/">Hospedagem</a></li>
+            <li><a href="servicos/">Serviços</a></li>
             <li><a href="#cars">Aluguel de Carros</a></li>
-            <li><a href="#blog">Blog</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contato/">Contato</a></li>
           </ul>
         </div>
         

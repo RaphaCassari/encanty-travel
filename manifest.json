@@ -4,16 +4,20 @@
   "description": "Ingressos para parques Disney e Universal, hospedagem e aluguel de carros em Orlando. Atendimento personalizado e parcelamento em até 12x.",
   "start_url": ".",
   "display": "standalone",
-  "background_color": "#1e3a5f",
-  "theme_color": "#1e3a5f",
+  "background_color": "#081426",
+  "theme_color": "#081426",
   "orientation": "portrait-primary",
   "scope": ".",
   "lang": "pt-BR",
-  "categories": ["travel", "tourism", "entertainment"],
+  "categories": [
+    "travel",
+    "tourism",
+    "entertainment"
+  ],
   "icons": [
     {
       "src": "assets/icons/icon.png",
-      "sizes": "512x512",
+      "sizes": "1080x1080",
       "type": "image/png",
       "purpose": "any maskable"
     }
@@ -23,19 +27,19 @@
       "name": "Ver Ingressos",
       "short_name": "Ingressos",
       "description": "Confira os ingressos disponíveis para parques",
-      "url": "#tickets"
+      "url": "ingressos/"
     },
     {
       "name": "Hospedagem",
       "short_name": "Hotéis",
       "description": "Veja opções de hospedagem em Orlando",
-      "url": "#hotels"
+      "url": "hospedagem/"
     },
     {
       "name": "Contato",
       "short_name": "Contato",
       "description": "Entre em contato conosco",
-      "url": "#contact"
+      "url": "contato/"
     }
   ],
   "related_applications": [],

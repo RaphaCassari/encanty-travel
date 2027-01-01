@@ -11,6 +11,11 @@
 
 ## Páginas principais
 - [Início](https://encantytravel.com.br/)
+- [Ingressos Disney e Universal em Orlando](https://encantytravel.com.br/ingressos/)
+- [Pacotes hotel + ingressos](https://encantytravel.com.br/pacotes/)
+- [Hospedagem em Orlando](https://encantytravel.com.br/hospedagem/)
+- [Serviços e destinos](https://encantytravel.com.br/servicos/)
+- [Contato e orçamento](https://encantytravel.com.br/contato/)
 - [Sobre a Raquel e a Encanty](https://encantytravel.com.br/sobre.html)
 - [Guiamento virtual por videochamada](https://encantytravel.com.br/guiamento-virtual.html)
 - [Como escolher uma agência para Orlando: 9 perguntas](https://encantytravel.com.br/blog-como-escolher-agencia-orlando.html)
