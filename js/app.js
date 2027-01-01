@@ -54,6 +54,25 @@ const ticketsData = [
     features: ['Wizarding World', 'Transformers', 'Minions']
   },
   {
+    id: 'universal-epic-universe',
+    parkName: 'Epic Universe',
+    category: 'universal',
+    image: 'images/blog/epic-universe-entrada.jpg',
+    description: 'O mais novo parque da Universal, com Super Nintendo World, Como Treinar o Seu Dragão e o novo mundo de Harry Potter.',
+    price: 164.99,
+    currency: 'USD',
+    priceFrom: true,
+    features: ['Super Nintendo World', 'How to Train Your Dragon - Isle of Berk', 'Harry Potter - Ministry of Magic', 'Dark Universe']
+  }
+];
+
+// Removidos temporariamente da vitrine (ainda salvos, só não aparecem no site).
+// Para reativar, mova o objeto de volta para dentro de ticketsData.
+const archivedTicketsData = [
+  // Promoção Park-to-Park + 2 dias grátis encerrada (vendas até 16/12/2026),
+  // removida da vitrine a pedido da Raquel em 01/01/2027. Ao reativar,
+  // atualize preço e condições e mova de volta para ticketsData.
+  {
     id: 'universal-park-to-park-promo',
     parkName: 'Park-to-Park + 2 Dias Grátis',
     category: 'universal',
@@ -74,22 +93,6 @@ const ticketsData = [
       'Também disponível com acesso ao Volcano Bay (consulte-nos)'
     ]
   },
-  {
-    id: 'universal-epic-universe',
-    parkName: 'Epic Universe',
-    category: 'universal',
-    image: 'images/blog/epic-universe-entrada.jpg',
-    description: 'O mais novo parque da Universal, com Super Nintendo World, Como Treinar o Seu Dragão e o novo mundo de Harry Potter.',
-    price: 164.99,
-    currency: 'USD',
-    priceFrom: true,
-    features: ['Super Nintendo World', 'How to Train Your Dragon - Isle of Berk', 'Harry Potter - Ministry of Magic', 'Dark Universe']
-  }
-];
-
-// Removidos temporariamente da vitrine (ainda salvos, só não aparecem no site).
-// Para reativar, mova o objeto de volta para dentro de ticketsData.
-const archivedTicketsData = [
   // Festa de Natal 2026 encerrada (noites até 21/12/2026). Ao reativar,
   // atualize datas e preço e mova de volta para ticketsData.
   {
