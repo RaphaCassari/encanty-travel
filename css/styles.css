@@ -425,6 +425,12 @@ input, textarea, select {
   width: 100%;
 }
 
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .nav-menu {
+    gap: 1rem;
+  }
+}
+
 .nav-toggle {
   display: none;
   flex-direction: column;
